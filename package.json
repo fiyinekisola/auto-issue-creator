@@ -1,0 +1,19 @@
+{
+  "name": "issue-machine",
+  "version": "0.1.0",
+  "description": "Codex-powered issue triage for GitHub repositories",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "bin": {
+    "issue-machine": "./bin/issue-machine.mjs"
+  },
+  "files": [
+    "bin/",
+    "finding.schema.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

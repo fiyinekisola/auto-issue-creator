@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["findings"],
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "type", "priority", "effort", "good_first_issue", "reduce_errors", "path", "line", "evidence", "impact"],
+        "properties": {
+          "title": { "type": "string" },
+          "type": { "type": "string", "enum": ["Bug", "Task"] },
+          "priority": { "type": "string", "enum": ["Low", "Medium"] },
+          "effort": { "type": "string", "enum": ["Low", "Medium"] },
+          "good_first_issue": { "type": "boolean" },
+          "reduce_errors": { "type": "boolean" },
+          "path": { "type": "string" },
+          "line": { "type": ["integer", "null"], "minimum": 1 },
+          "evidence": { "type": "string" },
+          "impact": { "type": "string" }
+        }
+      }
+    }
+  }
+}
